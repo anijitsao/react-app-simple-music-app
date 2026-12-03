@@ -42,7 +42,7 @@ const updateRating = async (req: Request, res: Response) => {
     let ratingToSave = isNaN(parseInt(rating as string))
       ? 1
       : parseInt(rating as string);
-
+    ratingToSave = ratingToSave > 5 ? 5 : ratingToSave;
     const query = fetchQueries("UPDATE_MUSIC");
     const values = [ratingToSave, id];
     const result = await connection.query(query, values);

@@ -10,6 +10,7 @@
     "ui:preview": "vite preview",
     "server:build": "tsc -p server/tsconfig.json",
     "server:preview": "node --env-file=.env ./server/dist/index.js",
+    "ingestion:db": "node --env-file=.env ./server/dist/ingestion.js",
     "start": "npm run ui:build && npm run server:build && npm run server:preview"
   },
   "type": "module",
