@@ -10,9 +10,7 @@ This is a _responsive web application_ for viewing in both Mobile and Desktop.
 
 Back end is implemented using [Node JS](https://nodejs.org/en/docs), [Express JS](https://expressjs.com/en/api.html) and [PostgreSQL Neon](https://neon.com/docs).
 
-
 ![Node JS](https://img.shields.io/badge/Node_JS-26.4.0-FFCD11?logo=nodedotjs&logoColor=FFCD11) ![Express JS](https://img.shields.io/badge/Express_JS-5.3.0-006D41?logo=express) ![npm](https://img.shields.io/badge/npm-12.2.2-00CA8E?logo=npm) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-19.0.1-4169E1?logo=postgresql) ![React JS](https://img.shields.io/badge/React_JS-19.3.1-61DAFB?logo=react) ![Typescript](https://img.shields.io/badge/Typescript-7.0.2-FF6600?logo=typescript) ![React Router](https://img.shields.io/badge/React_Router-7.18.6-CA4245?logo=reactrouter) ![Vite](https://img.shields.io/badge/Vite-8.3.8-9135FF?logo=vite) ![HTML5](https://img.shields.io/badge/HTML-5.0.0-E34826?logo=html5) ![CSS3](https://img.shields.io/badge/CSS-3.0.0-663399?logo=css&logoColor=00B265) ![Google Fonts](https://img.shields.io/badge/Google_Fonts-2.138.1-02B785?logo=googlefonts&logoColor=02B785) ![Font Awesome](https://img.shields.io/badge/Font_Awesome-7.3.1-538DD7?logo=fontawesome)
-
 
 ## Features
 
@@ -22,10 +20,8 @@ Back end is implemented using [Node JS](https://nodejs.org/en/docs), [Express JS
 
 <br/>
 
-
 4. This is Full Stack Simple Music Application.
 5. All the song details are stored in the [PostgreSQL Neon](https://neon.com/docs). You can either have one account or use local installation of the same.
-
 
 <ol start=6>
  <li> Application is loaded with the songs. </li>
@@ -55,6 +51,12 @@ $ cd react-app-simple-music-app
 $ npm install
 ```
 
+> :exclamation: Please make sure you have run the `ingestion.js` before starting the application. This will create the database for the application.
+
+```shell
+npm run ingestion:db
+```
+
 Run the server:
 
 ```
@@ -75,7 +77,7 @@ Desktop as well as Mobile version of the screenshots are given side by side.
  <img src="screenshots/desktop 1.png" width="590px" title="initial screen"/>
  <img src="screenshots/mobile 1.png" width="190px" title="initial screen"/> 
 </p>
- 
+
  <p> After loading the songs <br/> 
  <img src="screenshots/desktop 2.png" width="590px" title="After loading the songs screen"/>
  <img src="screenshots/mobile 2.png" width="190px" title="After loading the songs screen"/> 
