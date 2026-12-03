@@ -1,6 +1,6 @@
 {
   "name": "react-app-simple-music-app",
-  "version": "5.0.0",
+  "version": "5.1.0",
   "description": "",
   "main": "index.js",
   "scripts": {
@@ -10,6 +10,7 @@
     "ui:preview": "vite preview",
     "server:build": "tsc -p server/tsconfig.json",
     "server:preview": "node --env-file=.env ./server/dist/index.js",
+    "ingestion:db": "node --env-file=.env ./server/dist/ingestion.js",
     "start": "npm run ui:build && npm run server:build && npm run server:preview"
   },
   "type": "module",
@@ -28,7 +29,7 @@
     "cors": "^2.8.6",
     "express": "^5.3.0",
     "helmet": "^8.3.0",
-    "mongodb": "^7.9.1",
+    "pg": "^8.23.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-router-dom": "^7.18.7"
@@ -36,6 +37,7 @@
   "devDependencies": {
     "@types/cors": "^2.8.19",
     "@types/express": "^5.0.6",
+    "@types/pg": "^8.23.1",
     "@types/react": "^19.3.2",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.0",
